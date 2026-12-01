@@ -16,8 +16,3 @@ O **NeuroGroove** é o meu primeiro projeto completo de desenvolvimento web fron
 - **Spotify API**
 - **Web Speech API**
 - **Git & GitHub**
-
-## ⚙️ Como Executar
-1. Clone este repositório:
-   ```bash
-   git clone [https://github.com/GustavoDaCruz-07/neurogroove.git](https://github.com/GustavoDaCruz-07/neurogroove.git)
