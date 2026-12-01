@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroGroove - Controle por Voz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>NeuroGroove</h1>
+        <p class="subtitle">Controle de música por voz</p>
+
+        <div id="auth-section">
+            <button id="login-btn" class="btn primary">Conectar com Spotify</button>
+        </div>
+
+        <div id="player-section" class="hidden">
+            <div class="status-box">
+                <span id="mic-indicator" class="indicator off"></span>
+                <span id="status-text">Microfone desligado</span>
+            </div>
+
+            <div class="track-info">
+                <img id="album-art" src="https://via.placeholder.com/150" alt="Capa">
+                <h2 id="track-name">Nenhuma música tocando</h2>
+                <p id="artist-name">Dê play no Spotify</p>
+            </div>
+
+            <div class="controls">
+                <button id="toggle-voice-btn" class="btn voice">Ativar Comando de Voz</button>
+            </div>
+
+            <div class="commands-help">
+                <p><strong>Comandos:</strong> "Próxima", "Anterior", "Pausar", "Tocar", "Aumentar", "Baixar", "Diminuir"
+                </p>
+                <p id="last-command">Último comando: -</p>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
